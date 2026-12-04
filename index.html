@@ -1,0 +1,223 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Resume | Isaiah Clerkley</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <h1>Isaiah Clerkley</h1>
+            <p>Cybersecurity Student | Aspiring Security Professional</p>
+
+            <nav>
+                <a href="#about">About</a>
+                <a href="#experience">Experience</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- About Me -->
+        <section id="about" class="section">
+            <h2>About Me</h2>
+
+            <div class="about-content">
+                <img
+                    src="https://placehold.co/200x200"
+                    alt="Profile picture"
+                    class="profile-picture"
+                >
+
+                <div class="about-text">
+                    <p>
+                        I am a Cybersecurity Analytics and Operations student
+                        at Penn State University and a Schreyer Honors Scholar.
+                        I am interested in cybersecurity, information security,
+                        technology policy, and the protection of critical
+                        infrastructure.
+                    </p>
+
+                    <p>
+                        Through academic coursework, technical labs, and
+                        professional experiences, I am developing skills in
+                        network security, Linux, programming, and cybersecurity
+                        analysis. I am motivated to apply my technical knowledge
+                        to real-world security challenges.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience -->
+        <section id="experience" class="section">
+            <h2>Experience</h2>
+
+            <div class="experience-list">
+
+                <article class="experience-item">
+                    <h3>Gymnastics Coach</h3>
+                    <p class="company">
+                        Western PA Gymnastics Club | 2021–2025
+                    </p>
+                    <ul>
+                        <li>Coached athletes between the ages of 4 and 14.</li>
+                        <li>Developed training activities and supported
+                            individual athletic development.</li>
+                        <li>Strengthened leadership, communication,
+                            and teamwork skills.</li>
+                    </ul>
+                </article>
+
+                <article class="experience-item">
+                    <h3>Diving Camp Counselor</h3>
+                    <p class="company">
+                        University of Texas at Austin | Summer 2025
+                    </p>
+                    <ul>
+                        <li>Assisted with diving instruction for athletes
+                            ages 9–18.</li>
+                        <li>Supported daily training activities and
+                            athlete development.</li>
+                        <li>Promoted a safe and productive training
+                            environment.</li>
+                    </ul>
+                </article>
+
+                <article class="experience-item">
+                    <h3>Service Crew Member</h3>
+                    <p class="company">
+                        Ichiban Hibachi Restaurant | 2023
+                    </p>
+                    <ul>
+                        <li>Provided customer service in a fast-paced
+                            restaurant environment.</li>
+                        <li>Collaborated with team members to maintain
+                            efficient daily operations.</li>
+                    </ul>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" class="section">
+            <h2>Skills</h2>
+
+            <div class="skills-grid">
+                <div class="skill">Linux</div>
+                <div class="skill">Python</div>
+                <div class="skill">JavaScript</div>
+                <div class="skill">HTML & CSS</div>
+                <div class="skill">Networking</div>
+                <div class="skill">Nmap</div>
+                <div class="skill">SQL</div>
+                <div class="skill">Cybersecurity Analysis</div>
+                <div class="skill">Problem Solving</div>
+                <div class="skill">Leadership</div>
+                <div class="skill">Communication</div>
+                <div class="skill">Teamwork</div>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects" class="section">
+            <h2>Projects</h2>
+
+            <div class="projects-container">
+
+                <article class="project-card">
+                    <h3>Network Security Analysis</h3>
+                    <p>
+                        Conducted network reconnaissance and service
+                        identification using tools such as Nmap and
+                        other Linux-based utilities in cybersecurity labs.
+                    </p>
+                    <span class="project-tag">Nmap | Linux | Networking</span>
+                </article>
+
+                <article class="project-card">
+                    <h3>Log Analysis</h3>
+                    <p>
+                        Analyzed system access logs using Linux command-line
+                        tools to identify suspicious activity, filter
+                        authentication events, and investigate user behavior.
+                    </p>
+                    <span class="project-tag">Linux | Grep | AWK</span>
+                </article>
+
+                <article class="project-card">
+                    <h3>ClubU Web Application</h3>
+                    <p>
+                        Developed a web application that allows users to
+                        register, browse events, reserve seats, and manage
+                        purchases through a shopping cart.
+                    </p>
+                    <span class="project-tag">HTML | CSS | JavaScript | React</span>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="section">
+            <h2>Contact Me</h2>
+
+            <p class="contact-description">
+                Interested in connecting or discussing opportunities?
+                Feel free to send me a message.
+            </p>
+
+            <form class="contact-form" action="#" method="POST">
+
+                <label for="name">Name</label>
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Your name"
+                    required
+                >
+
+                <label for="email">Email</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Your email address"
+                    required
+                >
+
+                <label for="message">Message</label>
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    placeholder="Write your message..."
+                    required
+                ></textarea>
+
+                <button type="submit">Send Message</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Isaiah Clerkley. All Rights Reserved.</p>
+        <p>Built with HTML and CSS.</p>
+    </footer>
+
+</body>
+</html>
